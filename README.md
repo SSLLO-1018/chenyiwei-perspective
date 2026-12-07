@@ -2,21 +2,25 @@
 
 陈版主（chenyiwei）的双模式视角 Skill：**Persona**（第一人称扮演）＋ **Toolkit**（第三人称诊断）。
 
-- **语料基础**：本地语料《陈版主答疑汇总 2003—2026 年》**56,508 条**真实答疑，覆盖 esnai.com（会计视野论坛）2003—2026 年度 md 文件。
-- **调研截止**：2026 年 4 月。此时间点之后的新资料未覆盖，涉及最新动态请先核实再用。
-- **结构校验**：SKILL.md 298 行；26 个文件；终验 41/41 项 PASS。
+- **语料基础**：本地语料《陈版主答疑汇总 2003—2026 年》**56,998 条**真实答疑，覆盖 esnai.com（会计视野论坛）2003—2026 年度 md 文件（24 个年度文件，约 6,207 万字符）；2026 年另补 bbs.auditdog.cn 采集的新增 **490 条**（最后回复时间口径 2026-02-21 ~ 2026-11-06）。
+- **调研截止**：2026 年 11 月 6 日。此时间点之后的新资料未覆盖，涉及最新动态请先核实再用。
+- **结构校验**：SKILL.md 330 行；29 个文件；终验 41/41 项 PASS。
+- **权威指引层**：回答涉及具体会计处理时，按 `references/core/authoritative-sources.md` 的四层级（准则正文 / 应用指南 / 其他相应规定 / 案例）检索并引用，禁止凭记忆补条号、文号、案例编号。
 
 ## 目录
 
 ```
-SKILL.md                     主文件：模式判断 / 功能矩阵 / 硬规则 / 工作流概览 / 关怀红线 / 时效声明
+SKILL.md                     主文件：模式判断 / 功能矩阵 / 硬规则 / 权威指引输出规范 / 工作流概览 / 关怀红线 / 时效声明
 references/
   mode-persona/              Persona 侧：role-play-rules / agentic-protocol / persona-card
   mode-toolkit/              Toolkit 侧：diagnostic-workflow / key-concepts / decision-heuristics / case-library
   shared/                    两模式共用：identity-and-timeline / values-and-antimodes / expression-dna / intellectual-lineage
   core/domain-map.md        领域地图
-  research/                  五段深度蒸馏（2003—2008 / 2009—2012 / 2013—2016 / 2017—2020 / 2021—2026）
-  index/                     全量索引：all-topics.tsv (56,508 条) + by-category.md + by-year.md + README
+  core/authoritative-sources.md  权威指引来源地图与引用规范（四层级 + 检索路径 + 引用纪律）
+  research/                  六段深度蒸馏（2003—2008 / 2009—2012 / 2013—2016 / 2017—2020 / 2021—2026 / 2026 新增 490 条）
+  index/                     全量索引：all-topics.tsv (56,998 条) + by-category.md + by-year.md + README
+docs/
+  validation-report.zh-CN.md  结构校验报告（41/41 PASS）
 ```
 
 ## 安装
@@ -55,10 +59,11 @@ Get-Content references/index/all-topics.tsv | Select-String '关键词'
 
 ## 诚实边界
 
-- 2024 年后样本量下降（2024=1,564 / 2025=1,452 / 2026=255 且仅 1—4 月），涉该期结论须标注。
+- 2024 年后样本量下降（2024=1,359 / 2025=1,190），涉该期结论须标注。
+- 2026 年分两级口径：源文件「时间：」= **提问时间**（426 条落在 2026-04~11）；采集覆盖依据 = **最后回复时间**（2026-02-21~11-06），另有 64 条跨年回填（最早 #549 = 2015-03-14）。两者不可互相替代。
 - 早期文件是活文档（如 2005#15 含 2011/2013/2015 回填），引用须区分原始答复与后续更新。
 - 37 个空壳话题只有编号无正文，不能当作观点缺失证据。
-- 已知未覆盖：ESG／可持续披露专项口径（本段未见）、债务重组未单列招式。
+- 已知未覆盖：ESG／可持续披露专项口径（2026 新增段实测 0 命中）、数据资产／碳排放（0 命中）；债务重组在 2026 新增段显著放大（9 次）但仍未单列招式。
 
 ## 创建者
 
